@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "username": "oiOxOio",
-  "updated_at": "2026-12-01T13:03:38Z",
+  "updated_at": "2026-12-02T05:51:31Z",
   "source": "GitHub REST API",
   "scope": {
     "repositories": "Owned public non-fork repositories, including the profile repository",
@@ -11,7 +11,7 @@
     "languages": "GitHub Linguist byte counts across owned public non-fork repositories"
   },
   "repositories": 7,
-  "stars": 12,
+  "stars": 13,
   "pull_requests": 12,
   "merged_pull_requests": 11,
   "languages_status": "complete",
@@ -61,18 +61,18 @@
       "stars": 11
     },
     {
+      "name": "codex-plugins",
+      "url": "https://github.com/oiOxOio/codex-plugins",
+      "description": "Why.Ping 的 Codex 插件集合与远程插件市场。",
+      "language": "JavaScript",
+      "stars": 1
+    },
+    {
       "name": "shop",
       "url": "https://github.com/oiOxOio/shop",
       "description": "SpringBoot+Bootstrap项目，并整合thymeleaf进行页面渲染，实现了邮箱登录，商品搜索，商品筛选与分页，用户权限，收藏夹/购物车，使用支付宝购买商品，商家后台等功能",
       "language": "CSS",
       "stars": 1
-    },
-    {
-      "name": "codex-plugins",
-      "url": "https://github.com/oiOxOio/codex-plugins",
-      "description": "Why.Ping 的 Codex 插件集合与远程插件市场。",
-      "language": "JavaScript",
-      "stars": 0
     },
     {
       "name": "merry-christmas",
