@@ -6,7 +6,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://whp.plus">个人博客 · whp.plus</a>
+  <a href="https://whyping.cc">个人博客 · WhyPing's Home</a>
   &nbsp; · &nbsp;
   <a href="https://github.com/oiOxOio?tab=repositories">浏览公开仓库</a>
 </p>
